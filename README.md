@@ -12,6 +12,8 @@ Turn short videos into WhatsApp stickers with sound.
 
 To update, install the newer version over the old one. Your stickers stay. Lazka used to be called Boing, and it installs over Boing too.
 
+Your videos stay on your phone. Read the [privacy policy](privacy-policy.md).
+
 Lazka is not made by or connected to WhatsApp.
 
 Lazka includes open-source software. See the [licenses](licenses) folder.
