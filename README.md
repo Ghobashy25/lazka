@@ -2,7 +2,7 @@
 
 Turn short videos into WhatsApp stickers with sound.
 
-**[Download Lazka 1.4 for Android](../../raw/main/Lazka.apk)**
+**[Download Lazka 1.5 for Android](../../raw/main/Lazka.apk)**
 
 ## How to install
 
@@ -10,7 +10,9 @@ Turn short videos into WhatsApp stickers with sound.
 2. Open the downloaded file. If Android asks, allow your browser to install apps.
 3. Tap **Install**.
 
-To update, install the newer version over the old one. Your stickers stay. Lazka used to be called Boing, and it installs over Boing too.
+To update from 1.5 or later, install the newer version over the old one. Your stickers stay.
+
+**Coming from 1.4 or Boing?** 1.5 installs as a separate app, and your old stickers don't move over. Keep the old app until you've remade the ones you want, then uninstall it.
 
 Your videos stay on your phone. Read the [privacy policy](privacy-policy.md).
 
