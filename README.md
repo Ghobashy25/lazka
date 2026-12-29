@@ -12,7 +12,7 @@ Turn short videos into WhatsApp stickers with sound.
 
 To update from 1.5 or later, install the newer version over the old one. Your stickers stay.
 
-**Coming from 1.4 or Boing?** 1.5 installs as a separate app, and your old stickers don't move over. Keep the old app until you've remade the ones you want, then uninstall it.
+**Coming from 1.4 or earlier?** 1.5 installs as a separate app, and your old stickers don't move over. Keep the old app until you've remade the ones you want, then uninstall it.
 
 Your videos stay on your phone. Read the [privacy policy](privacy-policy.md).
 
