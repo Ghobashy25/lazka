@@ -1,14 +1,14 @@
 # Lazka لزقة
 
-Turn short videos into WhatsApp stickers with sound.
+Turn short videos into WhatsApp stickers with sound. New in 1.6: a gallery where you can share your sticker packs and get other people's.
 
-**[Download Lazka 1.5 for Android](../../raw/main/Lazka.apk)**
+**[Download Lazka 1.6 for Android](../../raw/main/Lazka.apk)**
 
 ## On Google Play
 
-Lazka 1.6, with a gallery for sharing sticker packs, is in closed testing on Google Play. If you've been added as a tester, [join the test here](https://play.google.com/apps/testing/com.lazka.stickers). It isn't open to everyone yet.
+Lazka is also in closed testing on Google Play. If you've been added as a tester, [join the test here](https://play.google.com/apps/testing/com.lazka.stickers) and install it from there. It isn't open to everyone on Google Play yet.
 
-## How to install 1.5
+## How to install
 
 1. Open the link above on your Android phone. Lazka needs Android 9 or newer.
 2. Open the downloaded file. If Android asks, allow your browser to install apps.
@@ -16,9 +16,9 @@ Lazka 1.6, with a gallery for sharing sticker packs, is in closed testing on Goo
 
 To update from 1.5 or later, install the newer version over the old one. Your stickers stay.
 
-**Coming from 1.4 or earlier?** 1.5 installs as a separate app, and your old stickers don't move over. Keep the old app until you've remade the ones you want, then uninstall it.
+**Coming from 1.4 or earlier?** This version installs as a separate app, and your old stickers don't move over. Keep the old app until you've remade the ones you want, then uninstall it.
 
-Your videos stay on your phone. Only packs you choose to publish in the gallery (new in 1.6) are uploaded. Read the [privacy policy](https://lazka-stickers.web.app/privacy) and the [terms](https://lazka-stickers.web.app/terms).
+Your videos stay on your phone. Only packs you choose to publish in the gallery are uploaded. Read the [privacy policy](https://lazka-stickers.web.app/privacy) and the [terms](https://lazka-stickers.web.app/terms).
 
 Lazka is not made by or connected to WhatsApp.
 
