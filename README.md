@@ -1,8 +1,8 @@
 # Lazka لزقة
 
-Turn short videos into WhatsApp stickers with sound. New in 1.6: a gallery where you can share your sticker packs and get other people's.
+Turn short videos into WhatsApp stickers with sound. New in 1.7: write on your stickers, use the app in Arabic, and share packs from the gallery with a link.
 
-**[Download Lazka 1.6 for Android](../../raw/main/Lazka.apk)**
+**[Download Lazka 1.7 for Android](../../raw/main/Lazka.apk)**
 
 ## On Google Play
 
